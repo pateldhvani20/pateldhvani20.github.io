@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Dhvani Patel — AI/ML Engineer · Python Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="loader" class="loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <div id="loader-name" class="loader-name"></div>
+      <div class="loader-track">
+        <div id="loader-bar" class="loader-bar"></div>
+      </div>
+      <div id="loader-pct" class="loader-pct">0%</div>
+    </div>
+  </div>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="topbar-progress-track">
+      <div id="scroll-progress" class="topbar-progress-bar"></div>
+    </div>
+    <div class="topbar-inner">
+      <a href="#home" id="brand-name" class="brand" data-nav="home"></a>
+      <nav id="nav-links" class="nav" aria-label="Primary"></nav>
+    </div>
+  </header>
+
+  <!-- Fixed Full-Screen Film Stage -->
+  <div class="stage" aria-hidden="true">
+    <div id="film-wrap" class="film-wrap">
+      <video
+        id="film"
+        class="film"
+        playsinline
+        webkit-playsinline="true"
+        muted
+        preload="auto"
+        poster="media/poster.jpg"
+      ></video>
+    </div>
+    <div class="mobile-vignette"></div>
+  </div>
+
+  <!-- Fixed Interactive UI Overlay Layer -->
+  <main class="overlay" id="overlay">
+    <!-- Intro Section -->
+    <section id="sec-intro" class="sec sec-intro" aria-label="Intro">
+      <div class="intro-block">
+        <p id="intro-greeting" class="intro-greeting"></p>
+        <h1 class="intro-name">
+          <span id="intro-first" class="intro-first"></span>
+          <span id="intro-last" class="intro-last"></span>
+        </h1>
+        <p id="intro-role" class="intro-role"></p>
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="intro-status"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sec-about" class="sec sec-about" aria-label="About">
+      <div class="glass panel-about">
+        <p id="about-eyebrow" class="eyebrow"></p>
+        <h2 id="about-title" class="sec-heading"></h2>
+        <p id="about-bio" class="body-copy"></p>
+        <div id="about-stats" class="stats-grid"></div>
+      </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="sec-work" class="sec sec-work" aria-label="Work">
+      <div class="work-stage">
+        <div class="work-header">
+          <p id="work-eyebrow" class="eyebrow"></p>
+          <h2 id="work-title" class="sec-heading"></h2>
+        </div>
+        <div id="work-cards" class="work-cards"></div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="sec-skills" class="sec sec-skills" aria-label="Skills">
+      <div class="glass panel-skills">
+        <p id="skills-eyebrow" class="eyebrow"></p>
+        <h2 id="skills-title" class="sec-heading"></h2>
+        <div id="skills-chips" class="skills-chips"></div>
+      </div>
+    </section>
+
+    <!-- Resume Section (Light Paper Card) -->
+    <section id="sec-resume" class="sec sec-resume" aria-label="Resume">
+      <div id="resume-paper" class="paper-card">
+        <div class="paper-head">
+          <div>
+            <p id="resume-eyebrow" class="paper-eyebrow"></p>
+            <h2 id="resume-title" class="paper-heading"></h2>
+          </div>
+          <span id="resume-monogram" class="paper-badge">DP</span>
+        </div>
+        <div class="paper-divider"></div>
+        <div class="paper-section">
+          <h3 class="paper-label">Experience</h3>
+          <div id="resume-exp" class="paper-list"></div>
+        </div>
+        <div class="paper-section">
+          <h3 class="paper-label">Education</h3>
+          <div id="resume-edu" class="paper-list"></div>
+        </div>
+        <div class="paper-actions">
+          <a id="resume-download" class="paper-btn" download>
+            <span id="resume-download-label"></span>
+            <span class="paper-btn-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="sec-contact" class="sec sec-contact" aria-label="Contact">
+      <!-- SVG Rounded Frame drawn around subject as she waves -->
+      <div id="contact-frame-wrap" class="contact-frame-wrap" aria-hidden="true">
+        <svg class="contact-frame-svg" viewBox="0 0 360 520" preserveAspectRatio="none">
+          <rect
+            id="contact-frame-rect"
+            class="contact-frame-rect"
+            x="6"
+            y="6"
+            width="348"
+            height="508"
+            rx="32"
+            ry="32"
+          />
+        </svg>
+      </div>
+
+      <div class="glass panel-contact">
+        <p id="contact-eyebrow" class="eyebrow"></p>
+        <h2 id="contact-title" class="sec-heading"></h2>
+        <p id="contact-subtitle" class="body-copy"></p>
+        <div class="contact-email-row">
+          <a id="contact-email" class="contact-email" href="#"></a>
+          <button id="copy-email" class="copy-btn" type="button">Copy</button>
+        </div>
+        <div id="contact-links" class="contact-links"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Scroll Hint -->
+  <div id="scroll-hint" class="scroll-hint" aria-hidden="true">
+    <span id="scroll-hint-text"></span>
+    <span class="scroll-hint-line"></span>
+  </div>
+
+  <!-- Virtual Scroll Track -->
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
